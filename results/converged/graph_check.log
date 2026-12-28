@@ -1,0 +1,5 @@
+2.6.0+cu124 NVIDIA GeForce RTX 4060 Laptop GPU Namespace(models=['Residual', 'BSARec', 'GRU4Rec', 'SASRec'], datasets=['ML1M'], seeds=[42, 43, 44], gate_lambda=0.5, out='results/converged', eager=False, check_graph=True)
+Residual capture check [8.114686694587629, 7.894365335051546] [8.114686694587629, 7.894365335051546] max_abs 0.0
+BSARec capture check [8.114698775773196, 7.894619039948454] [8.114698775773196, 7.894619039948454] max_abs 0.0
+GRU4Rec capture check [8.135616945876288, 8.12185405927835] [8.135616945876288, 8.12185405927835] max_abs 0.0
+SASRec capture check [8.101554445876289, 7.869466011597938] [8.101554445876289, 7.869466011597938] max_abs 0.0

@@ -1,0 +1,19 @@
+{
+  "users": 6040,
+  "items": 3416,
+  "events": 999611,
+  "same_time_pairs": 528654,
+  "archive_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "train": [
+    987531,
+    "5be57059d185cf6326e7fa83d514a0039c47939ae717403e2ddd9f42f2c43692"
+  ],
+  "dev": [
+    6040,
+    "a3180a313bd3d96d65e9496c61ceeee2b014515b2a87072fdcdc35dea31628b9"
+  ],
+  "test": [
+    6040,
+    "13f713a0bae08f29c8c036c4cbdae1464b2ec00abdb35348f6aa192522582d37"
+  ]
+}

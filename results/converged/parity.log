@@ -1,0 +1,9 @@
+PASS: residual bounds, zero amplitude, empty history and gradients
+PASS: padding, scoring, gate initialization, gradients, target isolation, ReChorus metrics
+hidden max_abs_error 1.1920928955078125e-06
+logits max_abs_error 1.1920928955078125e-07
+CE max_abs_error 0.0
+embedding_grad max_abs_error 1.1920928955078125e-07
+beta_grad max_abs_error 3.725290298461914e-09
+PASS: reference parity
+PASS: ML-1M sequences match up to item ID permutation: 6040 999611
